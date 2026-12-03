@@ -1,0 +1,8 @@
+# Local credentials
+db.php
+.env
+
+# IDE
+nbproject/
+.idea/
+.vscode/
